@@ -4,7 +4,7 @@
   "lat": 39.4991,
   "lon": -119.7681,
   "source": "NOAA NBM core AWS 00Z",
-  "generated_utc": "2026-12-19T01:17:46Z",
+  "generated_utc": "2026-12-19T06:17:07Z",
   "cycle_utc_iso": "2026-12-19T00:00:00Z",
   "cycle": "NBM 00Z",
   "valid_period": {
@@ -200,7 +200,7 @@
       "end_fxx": 39,
       "valid_start_utc": "2026-12-20T12:00:00Z",
       "valid_end_utc": "2026-12-20T15:00:00Z",
-      "WIND": 2,
+      "WIND": 1,
       "LIGHTNING": 1,
       "SNOW": 1,
       "VISIBILITY": 2,
@@ -387,9 +387,9 @@
         "impact_level": 1,
         "prob": 0.0,
         "probability": 0.0,
-        "metric": "P90 gust 10 mph",
+        "metric": "P90 gust 11 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 15,
+        "source_fxx": 9,
         "peak_valid_utc": "2026-12-19T03:00:00Z",
         "valid_start_utc": "2026-12-19T00:00:00Z",
         "valid_end_utc": "2026-12-19T03:00:00Z",
@@ -398,20 +398,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 15,
+            "fxx": 9,
             "valid_utc": "2026-12-19T03:00:00Z",
-            "p90_gust_mph": 10.5,
-            "gust_mph": 10.5,
+            "p90_gust_mph": 11.0,
+            "gust_mph": 11.0,
             "probabilities": {
               "prob_gt_30_mph": 0.0,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 10.5,
+            "value": 11.0,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -419,13 +419,13 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 10.5,
+        "gust_max_mph": 11.0,
         "values": {
           "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 10.5,
-          "gust_max_mph": 10.5,
-          "p90_gust_mph": 10.5,
+          "peak_gust_mph": 11.0,
+          "gust_max_mph": 11.0,
+          "p90_gust_mph": 11.0,
           "probabilities": {
             "prob_gt_30_mph": 0.0,
             "prob_gt_45_mph": 0.0,
@@ -433,13 +433,13 @@
             "prob_gt_65_mph": 0.0
           },
           "probability": 0.0,
-          "value": 10.5,
+          "value": 11.0,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "10 mph",
+        "display_value": "11 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 10.5,
+        "p90_gust_mph": 11.0,
         "probabilities": {
           "prob_gt_30_mph": 0.0,
           "prob_gt_45_mph": 0.0,
@@ -1105,7 +1105,7 @@
         "probability": 0.0,
         "metric": "P90 gust 8 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 18,
+        "source_fxx": 12,
         "peak_valid_utc": "2026-12-19T06:00:00Z",
         "valid_start_utc": "2026-12-19T03:00:00Z",
         "valid_end_utc": "2026-12-19T06:00:00Z",
@@ -1114,10 +1114,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 18,
+            "fxx": 12,
             "valid_utc": "2026-12-19T06:00:00Z",
             "p90_gust_mph": 8.3,
             "gust_mph": 8.3,
@@ -1821,7 +1821,7 @@
         "probability": 0.0,
         "metric": "P90 gust 6 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 21,
+        "source_fxx": 15,
         "peak_valid_utc": "2026-12-19T09:00:00Z",
         "valid_start_utc": "2026-12-19T06:00:00Z",
         "valid_end_utc": "2026-12-19T09:00:00Z",
@@ -1830,10 +1830,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 21,
+            "fxx": 15,
             "valid_utc": "2026-12-19T09:00:00Z",
             "p90_gust_mph": 5.8,
             "gust_mph": 5.8,
@@ -2537,7 +2537,7 @@
         "probability": 0.0,
         "metric": "P90 gust 5 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 24,
+        "source_fxx": 18,
         "peak_valid_utc": "2026-12-19T12:00:00Z",
         "valid_start_utc": "2026-12-19T09:00:00Z",
         "valid_end_utc": "2026-12-19T12:00:00Z",
@@ -2546,10 +2546,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 24,
+            "fxx": 18,
             "valid_utc": "2026-12-19T12:00:00Z",
             "p90_gust_mph": 5.4,
             "gust_mph": 5.4,
@@ -3251,9 +3251,9 @@
         "impact_level": 1,
         "prob": 0.0,
         "probability": 0.0,
-        "metric": "P90 gust 6 mph",
+        "metric": "P90 gust 7 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 27,
+        "source_fxx": 21,
         "peak_valid_utc": "2026-12-19T15:00:00Z",
         "valid_start_utc": "2026-12-19T12:00:00Z",
         "valid_end_utc": "2026-12-19T15:00:00Z",
@@ -3262,20 +3262,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 27,
+            "fxx": 21,
             "valid_utc": "2026-12-19T15:00:00Z",
-            "p90_gust_mph": 6.5,
-            "gust_mph": 6.5,
+            "p90_gust_mph": 6.7,
+            "gust_mph": 6.7,
             "probabilities": {
               "prob_gt_30_mph": 0.0,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 6.5,
+            "value": 6.7,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -3283,13 +3283,13 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 6.5,
+        "gust_max_mph": 6.7,
         "values": {
           "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 6.5,
-          "gust_max_mph": 6.5,
-          "p90_gust_mph": 6.5,
+          "peak_gust_mph": 6.7,
+          "gust_max_mph": 6.7,
+          "p90_gust_mph": 6.7,
           "probabilities": {
             "prob_gt_30_mph": 0.0,
             "prob_gt_45_mph": 0.0,
@@ -3297,13 +3297,13 @@
             "prob_gt_65_mph": 0.0
           },
           "probability": 0.0,
-          "value": 6.5,
+          "value": 6.7,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "6 mph",
+        "display_value": "7 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 6.5,
+        "p90_gust_mph": 6.7,
         "probabilities": {
           "prob_gt_30_mph": 0.0,
           "prob_gt_45_mph": 0.0,
@@ -3969,7 +3969,7 @@
         "probability": 0.0,
         "metric": "P90 gust 7 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 30,
+        "source_fxx": 24,
         "peak_valid_utc": "2026-12-19T18:00:00Z",
         "valid_start_utc": "2026-12-19T15:00:00Z",
         "valid_end_utc": "2026-12-19T18:00:00Z",
@@ -3978,10 +3978,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 30,
+            "fxx": 24,
             "valid_utc": "2026-12-19T18:00:00Z",
             "p90_gust_mph": 6.7,
             "gust_mph": 6.7,
@@ -4685,7 +4685,7 @@
         "probability": 0.0,
         "metric": "P90 gust 11 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 33,
+        "source_fxx": 27,
         "peak_valid_utc": "2026-12-19T21:00:00Z",
         "valid_start_utc": "2026-12-19T18:00:00Z",
         "valid_end_utc": "2026-12-19T21:00:00Z",
@@ -4694,20 +4694,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 33,
+            "fxx": 27,
             "valid_utc": "2026-12-19T21:00:00Z",
-            "p90_gust_mph": 11.4,
-            "gust_mph": 11.4,
+            "p90_gust_mph": 11.0,
+            "gust_mph": 11.0,
             "probabilities": {
               "prob_gt_30_mph": 0.0,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 11.4,
+            "value": 11.0,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -4715,13 +4715,13 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 11.4,
+        "gust_max_mph": 11.0,
         "values": {
           "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 11.4,
-          "gust_max_mph": 11.4,
-          "p90_gust_mph": 11.4,
+          "peak_gust_mph": 11.0,
+          "gust_max_mph": 11.0,
+          "p90_gust_mph": 11.0,
           "probabilities": {
             "prob_gt_30_mph": 0.0,
             "prob_gt_45_mph": 0.0,
@@ -4729,13 +4729,13 @@
             "prob_gt_65_mph": 0.0
           },
           "probability": 0.0,
-          "value": 11.4,
+          "value": 11.0,
           "unit": "mph"
         },
         "display_label": "P90 gust",
         "display_value": "11 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 11.4,
+        "p90_gust_mph": 11.0,
         "probabilities": {
           "prob_gt_30_mph": 0.0,
           "prob_gt_45_mph": 0.0,
@@ -5401,7 +5401,7 @@
         "probability": 0.0,
         "metric": "P90 gust 9 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 36,
+        "source_fxx": 30,
         "peak_valid_utc": "2026-12-20T00:00:00Z",
         "valid_start_utc": "2026-12-19T21:00:00Z",
         "valid_end_utc": "2026-12-20T00:00:00Z",
@@ -5410,10 +5410,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 36,
+            "fxx": 30,
             "valid_utc": "2026-12-20T00:00:00Z",
             "p90_gust_mph": 8.7,
             "gust_mph": 8.7,
@@ -6115,9 +6115,9 @@
         "impact_level": 1,
         "prob": 0.0,
         "probability": 0.0,
-        "metric": "P90 gust 17 mph",
+        "metric": "P90 gust 16 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 39,
+        "source_fxx": 33,
         "peak_valid_utc": "2026-12-20T03:00:00Z",
         "valid_start_utc": "2026-12-20T00:00:00Z",
         "valid_end_utc": "2026-12-20T03:00:00Z",
@@ -6126,20 +6126,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 39,
+            "fxx": 33,
             "valid_utc": "2026-12-20T03:00:00Z",
-            "p90_gust_mph": 16.8,
-            "gust_mph": 16.8,
+            "p90_gust_mph": 15.9,
+            "gust_mph": 15.9,
             "probabilities": {
               "prob_gt_30_mph": 0.0,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 16.8,
+            "value": 15.9,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -6147,13 +6147,13 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 16.8,
+        "gust_max_mph": 15.9,
         "values": {
           "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 16.8,
-          "gust_max_mph": 16.8,
-          "p90_gust_mph": 16.8,
+          "peak_gust_mph": 15.9,
+          "gust_max_mph": 15.9,
+          "p90_gust_mph": 15.9,
           "probabilities": {
             "prob_gt_30_mph": 0.0,
             "prob_gt_45_mph": 0.0,
@@ -6161,13 +6161,13 @@
             "prob_gt_65_mph": 0.0
           },
           "probability": 0.0,
-          "value": 16.8,
+          "value": 15.9,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "17 mph",
+        "display_value": "16 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 16.8,
+        "p90_gust_mph": 15.9,
         "probabilities": {
           "prob_gt_30_mph": 0.0,
           "prob_gt_45_mph": 0.0,
@@ -6828,12 +6828,12 @@
         "risk": 1,
         "risk_label": "Little to None",
         "level": 1,
-        "impact_level": 2,
-        "prob": 1.4673913043478262,
-        "probability": 1.4673913043478262,
+        "impact_level": 1,
+        "prob": 0.0,
+        "probability": 0.0,
         "metric": "P90 gust 20 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 42,
+        "source_fxx": 36,
         "peak_valid_utc": "2026-12-20T06:00:00Z",
         "valid_start_utc": "2026-12-20T03:00:00Z",
         "valid_end_utc": "2026-12-20T06:00:00Z",
@@ -6842,20 +6842,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 42,
+            "fxx": 36,
             "valid_utc": "2026-12-20T06:00:00Z",
-            "p90_gust_mph": 20.4,
-            "gust_mph": 20.4,
+            "p90_gust_mph": 20.1,
+            "gust_mph": 20.1,
             "probabilities": {
-              "prob_gt_30_mph": 1.5,
+              "prob_gt_30_mph": 0.5,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 20.4,
+            "value": 20.1,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -6863,29 +6863,29 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 20.4,
+        "gust_max_mph": 20.1,
         "values": {
-          "impact_level": 2,
+          "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 20.4,
-          "gust_max_mph": 20.4,
-          "p90_gust_mph": 20.4,
+          "peak_gust_mph": 20.1,
+          "gust_max_mph": 20.1,
+          "p90_gust_mph": 20.1,
           "probabilities": {
-            "prob_gt_30_mph": 1.5,
+            "prob_gt_30_mph": 0.5,
             "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 1.4673913043478262,
-          "value": 20.4,
+          "probability": 0.0,
+          "value": 20.1,
           "unit": "mph"
         },
         "display_label": "P90 gust",
         "display_value": "20 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 20.4,
+        "p90_gust_mph": 20.1,
         "probabilities": {
-          "prob_gt_30_mph": 1.5,
+          "prob_gt_30_mph": 0.5,
           "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
@@ -6894,12 +6894,12 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 12.0
+            "probability": 11.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 3.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 15.433,
@@ -7549,7 +7549,7 @@
         "probability": 0.0,
         "metric": "P90 gust 19 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 45,
+        "source_fxx": 39,
         "peak_valid_utc": "2026-12-20T09:00:00Z",
         "valid_start_utc": "2026-12-20T06:00:00Z",
         "valid_end_utc": "2026-12-20T09:00:00Z",
@@ -7558,20 +7558,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 45,
+            "fxx": 39,
             "valid_utc": "2026-12-20T09:00:00Z",
-            "p90_gust_mph": 19.2,
-            "gust_mph": 19.2,
+            "p90_gust_mph": 18.6,
+            "gust_mph": 18.6,
             "probabilities": {
               "prob_gt_30_mph": 0.5,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 19.2,
+            "value": 18.6,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -7579,13 +7579,13 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 19.2,
+        "gust_max_mph": 18.6,
         "values": {
           "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 19.2,
-          "gust_max_mph": 19.2,
-          "p90_gust_mph": 19.2,
+          "peak_gust_mph": 18.6,
+          "gust_max_mph": 18.6,
+          "p90_gust_mph": 18.6,
           "probabilities": {
             "prob_gt_30_mph": 0.5,
             "prob_gt_45_mph": 0.0,
@@ -7593,13 +7593,13 @@
             "prob_gt_65_mph": 0.0
           },
           "probability": 0.0,
-          "value": 19.2,
+          "value": 18.6,
           "unit": "mph"
         },
         "display_label": "P90 gust",
         "display_value": "19 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 19.2,
+        "p90_gust_mph": 18.6,
         "probabilities": {
           "prob_gt_30_mph": 0.5,
           "prob_gt_45_mph": 0.0,
@@ -7610,7 +7610,7 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 9.0
+            "probability": 8.0
           },
           {
             "threshold_mps": 11.318,
@@ -8265,7 +8265,7 @@
         "probability": 0.0,
         "metric": "P90 gust 17 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 48,
+        "source_fxx": 42,
         "peak_valid_utc": "2026-12-20T12:00:00Z",
         "valid_start_utc": "2026-12-20T09:00:00Z",
         "valid_end_utc": "2026-12-20T12:00:00Z",
@@ -8274,10 +8274,10 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 48,
+            "fxx": 42,
             "valid_utc": "2026-12-20T12:00:00Z",
             "p90_gust_mph": 17.2,
             "gust_mph": 17.2,
@@ -8326,7 +8326,7 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 4.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 11.318,
@@ -8973,15 +8973,15 @@
         "id": "WIND",
         "label": "Wind",
         "name": "Wind",
-        "risk": 2,
-        "risk_label": "Minor",
-        "level": 2,
-        "impact_level": 3,
-        "prob": 1.2716049382716053,
-        "probability": 1.2716049382716053,
+        "risk": 1,
+        "risk_label": "Little to None",
+        "level": 1,
+        "impact_level": 2,
+        "prob": 1.9782608695652175,
+        "probability": 1.9782608695652175,
         "metric": "P90 gust 22 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 51,
+        "source_fxx": 45,
         "peak_valid_utc": "2026-12-20T15:00:00Z",
         "valid_start_utc": "2026-12-20T12:00:00Z",
         "valid_end_utc": "2026-12-20T15:00:00Z",
@@ -8990,20 +8990,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 51,
+            "fxx": 45,
             "valid_utc": "2026-12-20T15:00:00Z",
-            "p90_gust_mph": 21.9,
-            "gust_mph": 21.9,
+            "p90_gust_mph": 22.1,
+            "gust_mph": 22.1,
             "probabilities": {
-              "prob_gt_30_mph": 4.4,
-              "prob_gt_45_mph": 1.3,
+              "prob_gt_30_mph": 2.0,
+              "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 21.9,
+            "value": 22.1,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -9011,30 +9011,30 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 21.9,
+        "gust_max_mph": 22.1,
         "values": {
-          "impact_level": 3,
+          "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 21.9,
-          "gust_max_mph": 21.9,
-          "p90_gust_mph": 21.9,
+          "peak_gust_mph": 22.1,
+          "gust_max_mph": 22.1,
+          "p90_gust_mph": 22.1,
           "probabilities": {
-            "prob_gt_30_mph": 4.4,
-            "prob_gt_45_mph": 1.3,
+            "prob_gt_30_mph": 2.0,
+            "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 1.2716049382716053,
-          "value": 21.9,
+          "probability": 1.9782608695652175,
+          "value": 22.1,
           "unit": "mph"
         },
         "display_label": "P90 gust",
         "display_value": "22 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 21.9,
+        "p90_gust_mph": 22.1,
         "probabilities": {
-          "prob_gt_30_mph": 4.4,
-          "prob_gt_45_mph": 1.3,
+          "prob_gt_30_mph": 2.0,
+          "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
         },
@@ -9042,27 +9042,27 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 30.0
+            "probability": 25.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 7.0
+            "probability": 3.0
           },
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 2.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 2.0
+            "probability": 0.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 1.0
+            "probability": 0.0
           },
           {
             "threshold_mps": 24.693,
@@ -9693,11 +9693,11 @@
         "risk_label": "Minor",
         "level": 2,
         "impact_level": 2,
-        "prob": 50.69565217391305,
-        "probability": 50.69565217391305,
-        "metric": "P90 gust 46 mph",
+        "prob": 46.71739130434783,
+        "probability": 46.71739130434783,
+        "metric": "P90 gust 44 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 54,
+        "source_fxx": 48,
         "peak_valid_utc": "2026-12-20T18:00:00Z",
         "valid_start_utc": "2026-12-20T15:00:00Z",
         "valid_end_utc": "2026-12-20T18:00:00Z",
@@ -9706,20 +9706,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 54,
+            "fxx": 48,
             "valid_utc": "2026-12-20T18:00:00Z",
-            "p90_gust_mph": 45.6,
-            "gust_mph": 45.6,
+            "p90_gust_mph": 44.1,
+            "gust_mph": 44.1,
             "probabilities": {
-              "prob_gt_30_mph": 50.7,
-              "prob_gt_45_mph": 11.8,
-              "prob_gt_58_mph": 0.0,
+              "prob_gt_30_mph": 46.7,
+              "prob_gt_45_mph": 10.2,
+              "prob_gt_58_mph": 0.7,
               "prob_gt_65_mph": 0.0
             },
-            "value": 45.6,
+            "value": 44.1,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -9727,63 +9727,63 @@
         ],
         "likelihood_category": "about_as_likely_as_not",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 45.6,
+        "gust_max_mph": 44.1,
         "values": {
           "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 45.6,
-          "gust_max_mph": 45.6,
-          "p90_gust_mph": 45.6,
+          "peak_gust_mph": 44.1,
+          "gust_max_mph": 44.1,
+          "p90_gust_mph": 44.1,
           "probabilities": {
-            "prob_gt_30_mph": 50.7,
-            "prob_gt_45_mph": 11.8,
-            "prob_gt_58_mph": 0.0,
+            "prob_gt_30_mph": 46.7,
+            "prob_gt_45_mph": 10.2,
+            "prob_gt_58_mph": 0.7,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 50.69565217391305,
-          "value": 45.6,
+          "probability": 46.71739130434783,
+          "value": 44.1,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "46 mph",
+        "display_value": "44 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 45.6,
+        "p90_gust_mph": 44.1,
         "probabilities": {
-          "prob_gt_30_mph": 50.7,
-          "prob_gt_45_mph": 11.8,
-          "prob_gt_58_mph": 0.0,
+          "prob_gt_30_mph": 46.7,
+          "prob_gt_45_mph": 10.2,
+          "prob_gt_58_mph": 0.7,
           "prob_gt_65_mph": 0.0
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 74.0
+            "probability": 70.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 65.0
+            "probability": 60.0
           },
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 37.0
+            "probability": 34.0
           },
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 30.0
+            "probability": 27.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 5.0
+            "probability": 4.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 0.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 28.809,
@@ -10409,11 +10409,11 @@
         "risk_label": "Moderate",
         "level": 3,
         "impact_level": 5,
-        "prob": 7.478260869565222,
-        "probability": 7.478260869565222,
-        "metric": "P90 gust 64 mph",
+        "prob": 5.608695652173917,
+        "probability": 5.608695652173917,
+        "metric": "P90 gust 63 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 57,
+        "source_fxx": 51,
         "peak_valid_utc": "2026-12-20T21:00:00Z",
         "valid_start_utc": "2026-12-20T18:00:00Z",
         "valid_end_utc": "2026-12-20T21:00:00Z",
@@ -10422,20 +10422,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 57,
+            "fxx": 51,
             "valid_utc": "2026-12-20T21:00:00Z",
-            "p90_gust_mph": 64.0,
-            "gust_mph": 64.0,
+            "p90_gust_mph": 62.9,
+            "gust_mph": 62.9,
             "probabilities": {
-              "prob_gt_30_mph": 82.4,
-              "prob_gt_45_mph": 59.1,
-              "prob_gt_58_mph": 21.9,
-              "prob_gt_65_mph": 7.5
+              "prob_gt_30_mph": 80.9,
+              "prob_gt_45_mph": 60.6,
+              "prob_gt_58_mph": 20.6,
+              "prob_gt_65_mph": 5.6
             },
-            "value": 64.0,
+            "value": 62.9,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -10443,43 +10443,43 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 64.0,
+        "gust_max_mph": 62.9,
         "values": {
           "impact_level": 5,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 64.0,
-          "gust_max_mph": 64.0,
-          "p90_gust_mph": 64.0,
+          "peak_gust_mph": 62.9,
+          "gust_max_mph": 62.9,
+          "p90_gust_mph": 62.9,
           "probabilities": {
-            "prob_gt_30_mph": 82.4,
-            "prob_gt_45_mph": 59.1,
-            "prob_gt_58_mph": 21.9,
-            "prob_gt_65_mph": 7.5
+            "prob_gt_30_mph": 80.9,
+            "prob_gt_45_mph": 60.6,
+            "prob_gt_58_mph": 20.6,
+            "prob_gt_65_mph": 5.6
           },
-          "probability": 7.478260869565222,
-          "value": 64.0,
+          "probability": 5.608695652173917,
+          "value": 62.9,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "64 mph",
+        "display_value": "63 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 64.0,
+        "p90_gust_mph": 62.9,
         "probabilities": {
-          "prob_gt_30_mph": 82.4,
-          "prob_gt_45_mph": 59.1,
-          "prob_gt_58_mph": 21.9,
-          "prob_gt_65_mph": 7.5
+          "prob_gt_30_mph": 80.9,
+          "prob_gt_45_mph": 60.6,
+          "prob_gt_58_mph": 20.6,
+          "prob_gt_65_mph": 5.6
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 92.0
+            "probability": 87.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 88.0
+            "probability": 85.0
           },
           {
             "threshold_mps": 15.433,
@@ -10489,22 +10489,22 @@
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 70.0
+            "probability": 73.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 55.0
+            "probability": 56.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 28.0
+            "probability": 27.0
           },
           {
             "threshold_mps": 28.809,
             "threshold_mph": 64.4,
-            "probability": 8.0
+            "probability": 6.0
           },
           {
             "threshold_mps": 32.924,
@@ -11125,11 +11125,11 @@
         "risk_label": "Moderate",
         "level": 3,
         "impact_level": 5,
-        "prob": 13.152173913043486,
-        "probability": 13.152173913043486,
-        "metric": "P90 gust 67 mph",
+        "prob": 11.217391304347833,
+        "probability": 11.217391304347833,
+        "metric": "P90 gust 66 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 60,
+        "source_fxx": 54,
         "peak_valid_utc": "2026-12-21T00:00:00Z",
         "valid_start_utc": "2026-12-20T21:00:00Z",
         "valid_end_utc": "2026-12-21T00:00:00Z",
@@ -11138,20 +11138,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 60,
+            "fxx": 54,
             "valid_utc": "2026-12-21T00:00:00Z",
-            "p90_gust_mph": 66.7,
-            "gust_mph": 66.7,
+            "p90_gust_mph": 65.5,
+            "gust_mph": 65.5,
             "probabilities": {
-              "prob_gt_30_mph": 83.4,
-              "prob_gt_45_mph": 60.5,
-              "prob_gt_58_mph": 23.7,
-              "prob_gt_65_mph": 13.2
+              "prob_gt_30_mph": 82.9,
+              "prob_gt_45_mph": 62.5,
+              "prob_gt_58_mph": 23.8,
+              "prob_gt_65_mph": 11.2
             },
-            "value": 66.7,
+            "value": 65.5,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -11159,43 +11159,43 @@
         ],
         "likelihood_category": "unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 66.7,
+        "gust_max_mph": 65.5,
         "values": {
           "impact_level": 5,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 66.7,
-          "gust_max_mph": 66.7,
-          "p90_gust_mph": 66.7,
+          "peak_gust_mph": 65.5,
+          "gust_max_mph": 65.5,
+          "p90_gust_mph": 65.5,
           "probabilities": {
-            "prob_gt_30_mph": 83.4,
-            "prob_gt_45_mph": 60.5,
-            "prob_gt_58_mph": 23.7,
-            "prob_gt_65_mph": 13.2
+            "prob_gt_30_mph": 82.9,
+            "prob_gt_45_mph": 62.5,
+            "prob_gt_58_mph": 23.8,
+            "prob_gt_65_mph": 11.2
           },
-          "probability": 13.152173913043486,
-          "value": 66.7,
+          "probability": 11.217391304347833,
+          "value": 65.5,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "67 mph",
+        "display_value": "66 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 66.7,
+        "p90_gust_mph": 65.5,
         "probabilities": {
-          "prob_gt_30_mph": 83.4,
-          "prob_gt_45_mph": 60.5,
-          "prob_gt_58_mph": 23.7,
-          "prob_gt_65_mph": 13.2
+          "prob_gt_30_mph": 82.9,
+          "prob_gt_45_mph": 62.5,
+          "prob_gt_58_mph": 23.8,
+          "prob_gt_65_mph": 11.2
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 95.0
+            "probability": 94.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 90.0
+            "probability": 89.0
           },
           {
             "threshold_mps": 15.433,
@@ -11205,27 +11205,27 @@
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 70.0
+            "probability": 72.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 57.0
+            "probability": 59.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 28.0
+            "probability": 29.0
           },
           {
             "threshold_mps": 28.809,
             "threshold_mph": 64.4,
-            "probability": 14.0
+            "probability": 12.0
           },
           {
             "threshold_mps": 32.924,
             "threshold_mph": 73.6,
-            "probability": 1.0
+            "probability": 0.0
           }
         ]
       },
@@ -11841,11 +11841,11 @@
         "risk_label": "Moderate",
         "level": 3,
         "impact_level": 5,
-        "prob": 7.673913043478263,
-        "probability": 7.673913043478263,
-        "metric": "P90 gust 63 mph",
+        "prob": 7.608695652173917,
+        "probability": 7.608695652173917,
+        "metric": "P90 gust 62 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 63,
+        "source_fxx": 57,
         "peak_valid_utc": "2026-12-21T03:00:00Z",
         "valid_start_utc": "2026-12-21T00:00:00Z",
         "valid_end_utc": "2026-12-21T03:00:00Z",
@@ -11854,20 +11854,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 63,
+            "fxx": 57,
             "valid_utc": "2026-12-21T03:00:00Z",
-            "p90_gust_mph": 63.1,
-            "gust_mph": 63.1,
+            "p90_gust_mph": 61.5,
+            "gust_mph": 61.5,
             "probabilities": {
-              "prob_gt_30_mph": 77.4,
-              "prob_gt_45_mph": 50.1,
-              "prob_gt_58_mph": 17.0,
-              "prob_gt_65_mph": 7.7
+              "prob_gt_30_mph": 78.4,
+              "prob_gt_45_mph": 48.9,
+              "prob_gt_58_mph": 16.3,
+              "prob_gt_65_mph": 7.6
             },
-            "value": 63.1,
+            "value": 61.5,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -11875,38 +11875,38 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 63.1,
+        "gust_max_mph": 61.5,
         "values": {
           "impact_level": 5,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 63.1,
-          "gust_max_mph": 63.1,
-          "p90_gust_mph": 63.1,
+          "peak_gust_mph": 61.5,
+          "gust_max_mph": 61.5,
+          "p90_gust_mph": 61.5,
           "probabilities": {
-            "prob_gt_30_mph": 77.4,
-            "prob_gt_45_mph": 50.1,
-            "prob_gt_58_mph": 17.0,
-            "prob_gt_65_mph": 7.7
+            "prob_gt_30_mph": 78.4,
+            "prob_gt_45_mph": 48.9,
+            "prob_gt_58_mph": 16.3,
+            "prob_gt_65_mph": 7.6
           },
-          "probability": 7.673913043478263,
-          "value": 63.1,
+          "probability": 7.608695652173917,
+          "value": 61.5,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "63 mph",
+        "display_value": "62 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 63.1,
+        "p90_gust_mph": 61.5,
         "probabilities": {
-          "prob_gt_30_mph": 77.4,
-          "prob_gt_45_mph": 50.1,
-          "prob_gt_58_mph": 17.0,
-          "prob_gt_65_mph": 7.7
+          "prob_gt_30_mph": 78.4,
+          "prob_gt_45_mph": 48.9,
+          "prob_gt_58_mph": 16.3,
+          "prob_gt_65_mph": 7.6
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 91.0
+            "probability": 89.0
           },
           {
             "threshold_mps": 11.318,
@@ -11916,22 +11916,22 @@
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 72.0
+            "probability": 74.0
           },
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 69.0
+            "probability": 70.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 43.0
+            "probability": 41.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 21.0
+            "probability": 20.0
           },
           {
             "threshold_mps": 28.809,
@@ -11941,7 +11941,7 @@
           {
             "threshold_mps": 32.924,
             "threshold_mph": 73.6,
-            "probability": 3.0
+            "probability": 2.0
           }
         ]
       },
@@ -12451,11 +12451,11 @@
         "risk_label": "Moderate",
         "level": 3,
         "impact_level": 5,
-        "prob": 2.8695652173913055,
-        "probability": 2.8695652173913055,
-        "metric": "P90 gust 55 mph",
+        "prob": 2.9347826086956528,
+        "probability": 2.9347826086956528,
+        "metric": "P90 gust 56 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 66,
+        "source_fxx": 60,
         "peak_valid_utc": "2026-12-21T06:00:00Z",
         "valid_start_utc": "2026-12-21T03:00:00Z",
         "valid_end_utc": "2026-12-21T06:00:00Z",
@@ -12464,20 +12464,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 66,
+            "fxx": 60,
             "valid_utc": "2026-12-21T06:00:00Z",
-            "p90_gust_mph": 54.8,
-            "gust_mph": 54.8,
+            "p90_gust_mph": 55.7,
+            "gust_mph": 55.7,
             "probabilities": {
-              "prob_gt_30_mph": 72.4,
-              "prob_gt_45_mph": 26.8,
-              "prob_gt_58_mph": 7.9,
+              "prob_gt_30_mph": 72.9,
+              "prob_gt_45_mph": 29.3,
+              "prob_gt_58_mph": 8.6,
               "prob_gt_65_mph": 2.9
             },
-            "value": 54.8,
+            "value": 55.7,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -12485,43 +12485,43 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 54.8,
+        "gust_max_mph": 55.7,
         "values": {
           "impact_level": 5,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 54.8,
-          "gust_max_mph": 54.8,
-          "p90_gust_mph": 54.8,
+          "peak_gust_mph": 55.7,
+          "gust_max_mph": 55.7,
+          "p90_gust_mph": 55.7,
           "probabilities": {
-            "prob_gt_30_mph": 72.4,
-            "prob_gt_45_mph": 26.8,
-            "prob_gt_58_mph": 7.9,
+            "prob_gt_30_mph": 72.9,
+            "prob_gt_45_mph": 29.3,
+            "prob_gt_58_mph": 8.6,
             "prob_gt_65_mph": 2.9
           },
-          "probability": 2.8695652173913055,
-          "value": 54.8,
+          "probability": 2.9347826086956528,
+          "value": 55.7,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "55 mph",
+        "display_value": "56 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 54.8,
+        "p90_gust_mph": 55.7,
         "probabilities": {
-          "prob_gt_30_mph": 72.4,
-          "prob_gt_45_mph": 26.8,
-          "prob_gt_58_mph": 7.9,
+          "prob_gt_30_mph": 72.9,
+          "prob_gt_45_mph": 29.3,
+          "prob_gt_58_mph": 8.6,
           "prob_gt_65_mph": 2.9
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 84.0
+            "probability": 83.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 78.0
+            "probability": 79.0
           },
           {
             "threshold_mps": 15.433,
@@ -12531,17 +12531,17 @@
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 45.0
+            "probability": 41.0
           },
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 20.0
+            "probability": 25.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 10.0
+            "probability": 11.0
           },
           {
             "threshold_mps": 28.809,
@@ -12551,7 +12551,7 @@
           {
             "threshold_mps": 32.924,
             "threshold_mph": 73.6,
-            "probability": 1.0
+            "probability": 2.0
           }
         ]
       },
@@ -13060,12 +13060,12 @@
         "risk": 2,
         "risk_label": "Minor",
         "level": 2,
-        "impact_level": 2,
-        "prob": 33.14130434782609,
-        "probability": 33.14130434782609,
-        "metric": "P90 gust 37 mph",
+        "impact_level": 3,
+        "prob": 6.086419753086421,
+        "probability": 6.086419753086421,
+        "metric": "P90 gust 36 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 69,
+        "source_fxx": 63,
         "peak_valid_utc": "2026-12-21T09:00:00Z",
         "valid_start_utc": "2026-12-21T06:00:00Z",
         "valid_end_utc": "2026-12-21T09:00:00Z",
@@ -13074,69 +13074,69 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 69,
+            "fxx": 63,
             "valid_utc": "2026-12-21T09:00:00Z",
-            "p90_gust_mph": 36.7,
-            "gust_mph": 36.7,
+            "p90_gust_mph": 36.2,
+            "gust_mph": 36.2,
             "probabilities": {
-              "prob_gt_30_mph": 33.1,
-              "prob_gt_45_mph": 3.9,
-              "prob_gt_58_mph": 0.0,
+              "prob_gt_30_mph": 29.7,
+              "prob_gt_45_mph": 6.1,
+              "prob_gt_58_mph": 0.7,
               "prob_gt_65_mph": 0.0
             },
-            "value": 36.7,
+            "value": 36.2,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
           }
         ],
-        "likelihood_category": "about_as_likely_as_not",
+        "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 36.7,
+        "gust_max_mph": 36.2,
         "values": {
-          "impact_level": 2,
+          "impact_level": 3,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 36.7,
-          "gust_max_mph": 36.7,
-          "p90_gust_mph": 36.7,
+          "peak_gust_mph": 36.2,
+          "gust_max_mph": 36.2,
+          "p90_gust_mph": 36.2,
           "probabilities": {
-            "prob_gt_30_mph": 33.1,
-            "prob_gt_45_mph": 3.9,
-            "prob_gt_58_mph": 0.0,
+            "prob_gt_30_mph": 29.7,
+            "prob_gt_45_mph": 6.1,
+            "prob_gt_58_mph": 0.7,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 33.14130434782609,
-          "value": 36.7,
+          "probability": 6.086419753086421,
+          "value": 36.2,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "37 mph",
+        "display_value": "36 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 36.7,
+        "p90_gust_mph": 36.2,
         "probabilities": {
-          "prob_gt_30_mph": 33.1,
-          "prob_gt_45_mph": 3.9,
-          "prob_gt_58_mph": 0.0,
+          "prob_gt_30_mph": 29.7,
+          "prob_gt_45_mph": 6.1,
+          "prob_gt_58_mph": 0.7,
           "prob_gt_65_mph": 0.0
         },
         "native_probability_thresholds": [
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 72.0
+            "probability": 67.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 50.0
+            "probability": 45.0
           },
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 17.0
+            "probability": 15.0
           },
           {
             "threshold_mps": 17.491,
@@ -13146,12 +13146,12 @@
           {
             "threshold_mps": 21.092,
             "threshold_mph": 47.2,
-            "probability": 2.0
+            "probability": 5.0
           },
           {
             "threshold_mps": 24.693,
             "threshold_mph": 55.2,
-            "probability": 0.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 28.809,
@@ -13671,11 +13671,11 @@
         "risk_label": "Little to None",
         "level": 1,
         "impact_level": 2,
-        "prob": 4.4021739130434785,
-        "probability": 4.4021739130434785,
-        "metric": "P90 gust 25 mph",
+        "prob": 2.9782608695652177,
+        "probability": 2.9782608695652177,
+        "metric": "P90 gust 22 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 72,
+        "source_fxx": 66,
         "peak_valid_utc": "2026-12-21T12:00:00Z",
         "valid_start_utc": "2026-12-21T09:00:00Z",
         "valid_end_utc": "2026-12-21T12:00:00Z",
@@ -13684,20 +13684,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 72,
+            "fxx": 66,
             "valid_utc": "2026-12-21T12:00:00Z",
-            "p90_gust_mph": 24.6,
-            "gust_mph": 24.6,
+            "p90_gust_mph": 22.1,
+            "gust_mph": 22.1,
             "probabilities": {
-              "prob_gt_30_mph": 4.4,
+              "prob_gt_30_mph": 3.0,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 24.6,
+            "value": 22.1,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -13705,29 +13705,29 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 24.6,
+        "gust_max_mph": 22.1,
         "values": {
           "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 24.6,
-          "gust_max_mph": 24.6,
-          "p90_gust_mph": 24.6,
+          "peak_gust_mph": 22.1,
+          "gust_max_mph": 22.1,
+          "p90_gust_mph": 22.1,
           "probabilities": {
-            "prob_gt_30_mph": 4.4,
+            "prob_gt_30_mph": 3.0,
             "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 4.4021739130434785,
-          "value": 24.6,
+          "probability": 2.9782608695652177,
+          "value": 22.1,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "25 mph",
+        "display_value": "22 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 24.6,
+        "p90_gust_mph": 22.1,
         "probabilities": {
-          "prob_gt_30_mph": 4.4,
+          "prob_gt_30_mph": 3.0,
           "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
@@ -13736,17 +13736,17 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 28.0
+            "probability": 20.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 9.0
+            "probability": 4.0
           },
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 0.0
+            "probability": 2.0
           },
           {
             "threshold_mps": 17.491,
@@ -14280,12 +14280,12 @@
         "risk": 1,
         "risk_label": "Little to None",
         "level": 1,
-        "impact_level": 2,
-        "prob": 2.445652173913044,
-        "probability": 2.445652173913044,
-        "metric": "P90 gust 20 mph",
+        "impact_level": 1,
+        "prob": 0.0,
+        "probability": 0.0,
+        "metric": "P90 gust 19 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 75,
+        "source_fxx": 69,
         "peak_valid_utc": "2026-12-21T15:00:00Z",
         "valid_start_utc": "2026-12-21T12:00:00Z",
         "valid_end_utc": "2026-12-21T15:00:00Z",
@@ -14294,20 +14294,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 75,
+            "fxx": 69,
             "valid_utc": "2026-12-21T15:00:00Z",
-            "p90_gust_mph": 20.1,
-            "gust_mph": 20.1,
+            "p90_gust_mph": 18.6,
+            "gust_mph": 18.6,
             "probabilities": {
-              "prob_gt_30_mph": 2.4,
+              "prob_gt_30_mph": 0.5,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 20.1,
+            "value": 18.6,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -14315,29 +14315,29 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 20.1,
+        "gust_max_mph": 18.6,
         "values": {
-          "impact_level": 2,
+          "impact_level": 1,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 20.1,
-          "gust_max_mph": 20.1,
-          "p90_gust_mph": 20.1,
+          "peak_gust_mph": 18.6,
+          "gust_max_mph": 18.6,
+          "p90_gust_mph": 18.6,
           "probabilities": {
-            "prob_gt_30_mph": 2.4,
+            "prob_gt_30_mph": 0.5,
             "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 2.445652173913044,
-          "value": 20.1,
+          "probability": 0.0,
+          "value": 18.6,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "20 mph",
+        "display_value": "19 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 20.1,
+        "p90_gust_mph": 18.6,
         "probabilities": {
-          "prob_gt_30_mph": 2.4,
+          "prob_gt_30_mph": 0.5,
           "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
@@ -14346,12 +14346,12 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 11.0
+            "probability": 8.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 5.0
+            "probability": 1.0
           },
           {
             "threshold_mps": 15.433,
@@ -14891,11 +14891,11 @@
         "risk_label": "Little to None",
         "level": 1,
         "impact_level": 2,
-        "prob": 4.4021739130434785,
-        "probability": 4.4021739130434785,
-        "metric": "P90 gust 24 mph",
+        "prob": 5.380434782608696,
+        "probability": 5.380434782608696,
+        "metric": "P90 gust 26 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 78,
+        "source_fxx": 72,
         "peak_valid_utc": "2026-12-21T18:00:00Z",
         "valid_start_utc": "2026-12-21T15:00:00Z",
         "valid_end_utc": "2026-12-21T18:00:00Z",
@@ -14904,20 +14904,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 78,
+            "fxx": 72,
             "valid_utc": "2026-12-21T18:00:00Z",
-            "p90_gust_mph": 23.7,
-            "gust_mph": 23.7,
+            "p90_gust_mph": 25.7,
+            "gust_mph": 25.7,
             "probabilities": {
-              "prob_gt_30_mph": 4.4,
+              "prob_gt_30_mph": 5.4,
               "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 23.7,
+            "value": 25.7,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -14925,29 +14925,29 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 23.7,
+        "gust_max_mph": 25.7,
         "values": {
           "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 23.7,
-          "gust_max_mph": 23.7,
-          "p90_gust_mph": 23.7,
+          "peak_gust_mph": 25.7,
+          "gust_max_mph": 25.7,
+          "p90_gust_mph": 25.7,
           "probabilities": {
-            "prob_gt_30_mph": 4.4,
+            "prob_gt_30_mph": 5.4,
             "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 4.4021739130434785,
-          "value": 23.7,
+          "probability": 5.380434782608696,
+          "value": 25.7,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "24 mph",
+        "display_value": "26 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 23.7,
+        "p90_gust_mph": 25.7,
         "probabilities": {
-          "prob_gt_30_mph": 4.4,
+          "prob_gt_30_mph": 5.4,
           "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
@@ -14956,12 +14956,12 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 26.0
+            "probability": 18.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 9.0
+            "probability": 11.0
           },
           {
             "threshold_mps": 15.433,
@@ -15501,11 +15501,11 @@
         "risk_label": "Little to None",
         "level": 1,
         "impact_level": 2,
-        "prob": 12.82608695652174,
-        "probability": 12.82608695652174,
-        "metric": "P90 gust 31 mph",
+        "prob": 11.82608695652174,
+        "probability": 11.82608695652174,
+        "metric": "P90 gust 30 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 81,
+        "source_fxx": 75,
         "peak_valid_utc": "2026-12-21T21:00:00Z",
         "valid_start_utc": "2026-12-21T18:00:00Z",
         "valid_end_utc": "2026-12-21T21:00:00Z",
@@ -15514,20 +15514,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 81,
+            "fxx": 75,
             "valid_utc": "2026-12-21T21:00:00Z",
-            "p90_gust_mph": 30.6,
-            "gust_mph": 30.6,
+            "p90_gust_mph": 29.5,
+            "gust_mph": 29.5,
             "probabilities": {
-              "prob_gt_30_mph": 12.8,
+              "prob_gt_30_mph": 11.8,
               "prob_gt_45_mph": 0.3,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 30.6,
+            "value": 29.5,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -15535,29 +15535,29 @@
         ],
         "likelihood_category": "unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 30.6,
+        "gust_max_mph": 29.5,
         "values": {
           "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 30.6,
-          "gust_max_mph": 30.6,
-          "p90_gust_mph": 30.6,
+          "peak_gust_mph": 29.5,
+          "gust_max_mph": 29.5,
+          "p90_gust_mph": 29.5,
           "probabilities": {
-            "prob_gt_30_mph": 12.8,
+            "prob_gt_30_mph": 11.8,
             "prob_gt_45_mph": 0.3,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 12.82608695652174,
-          "value": 30.6,
+          "probability": 11.82608695652174,
+          "value": 29.5,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "31 mph",
+        "display_value": "30 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 30.6,
+        "p90_gust_mph": 29.5,
         "probabilities": {
-          "prob_gt_30_mph": 12.8,
+          "prob_gt_30_mph": 11.8,
           "prob_gt_45_mph": 0.3,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
@@ -15566,17 +15566,17 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 51.0
+            "probability": 40.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 21.0
+            "probability": 20.0
           },
           {
             "threshold_mps": 15.433,
             "threshold_mph": 34.5,
-            "probability": 5.0
+            "probability": 4.0
           },
           {
             "threshold_mps": 17.491,
@@ -16111,11 +16111,11 @@
         "risk_label": "Little to None",
         "level": 1,
         "impact_level": 2,
-        "prob": 8.358695652173914,
-        "probability": 8.358695652173914,
-        "metric": "P90 gust 28 mph",
+        "prob": 9.82608695652174,
+        "probability": 9.82608695652174,
+        "metric": "P90 gust 30 mph",
         "driver": "NBM QMD 10-meter wind gust percentiles and probability-of-threshold exceedance at KRNO",
-        "source_fxx": 84,
+        "source_fxx": 78,
         "peak_valid_utc": "2026-12-22T00:00:00Z",
         "valid_start_utc": "2026-12-21T21:00:00Z",
         "valid_end_utc": "2026-12-22T00:00:00Z",
@@ -16124,20 +16124,20 @@
         "window_hours": 3,
         "data_status": "live",
         "method": "nbm_qmd_aws_gridpoint",
-        "source": "NOAA NBM QMD AWS 12Z",
+        "source": "NOAA NBM QMD AWS 18Z",
         "hourly_values": [
           {
-            "fxx": 84,
+            "fxx": 78,
             "valid_utc": "2026-12-22T00:00:00Z",
-            "p90_gust_mph": 28.0,
-            "gust_mph": 28.0,
+            "p90_gust_mph": 29.5,
+            "gust_mph": 29.5,
             "probabilities": {
-              "prob_gt_30_mph": 8.4,
-              "prob_gt_45_mph": 0.3,
+              "prob_gt_30_mph": 9.8,
+              "prob_gt_45_mph": 0.0,
               "prob_gt_58_mph": 0.0,
               "prob_gt_65_mph": 0.0
             },
-            "value": 28.0,
+            "value": 29.5,
             "unit": "mph",
             "label": "P90 gust",
             "window_hours": 3
@@ -16145,30 +16145,30 @@
         ],
         "likelihood_category": "extremely_unlikely",
         "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-        "gust_max_mph": 28.0,
+        "gust_max_mph": 29.5,
         "values": {
           "impact_level": 2,
           "risk_method": "krno_threshold_probability_matrix_qmd_gust_percentiles",
-          "peak_gust_mph": 28.0,
-          "gust_max_mph": 28.0,
-          "p90_gust_mph": 28.0,
+          "peak_gust_mph": 29.5,
+          "gust_max_mph": 29.5,
+          "p90_gust_mph": 29.5,
           "probabilities": {
-            "prob_gt_30_mph": 8.4,
-            "prob_gt_45_mph": 0.3,
+            "prob_gt_30_mph": 9.8,
+            "prob_gt_45_mph": 0.0,
             "prob_gt_58_mph": 0.0,
             "prob_gt_65_mph": 0.0
           },
-          "probability": 8.358695652173914,
-          "value": 28.0,
+          "probability": 9.82608695652174,
+          "value": 29.5,
           "unit": "mph"
         },
         "display_label": "P90 gust",
-        "display_value": "28 mph",
+        "display_value": "30 mph",
         "methodology": "Wind timeline uses QMD P90 gust for display and QMD probability-of-threshold exceedance mapped through the KRNO likelihood-vs-impact risk matrix.",
-        "p90_gust_mph": 28.0,
+        "p90_gust_mph": 29.5,
         "probabilities": {
-          "prob_gt_30_mph": 8.4,
-          "prob_gt_45_mph": 0.3,
+          "prob_gt_30_mph": 9.8,
+          "prob_gt_45_mph": 0.0,
           "prob_gt_58_mph": 0.0,
           "prob_gt_65_mph": 0.0
         },
@@ -16176,12 +16176,12 @@
           {
             "threshold_mps": 8.746,
             "threshold_mph": 19.6,
-            "probability": 27.0
+            "probability": 28.0
           },
           {
             "threshold_mps": 11.318,
             "threshold_mph": 25.3,
-            "probability": 15.0
+            "probability": 18.0
           },
           {
             "threshold_mps": 15.433,
@@ -16191,7 +16191,7 @@
           {
             "threshold_mps": 17.491,
             "threshold_mph": 39.1,
-            "probability": 1.0
+            "probability": 0.0
           },
           {
             "threshold_mps": 21.092,
