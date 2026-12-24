@@ -3,35 +3,35 @@
   "site_name": "Reno-Tahoe International Airport",
   "lat": 39.4991,
   "lon": -119.7681,
-  "source": "NOAA NBM core AWS 06Z",
-  "generated_utc": "2026-12-24T11:04:42Z",
-  "cycle_utc_iso": "2026-12-24T06:00:00Z",
-  "cycle": "NBM 06Z",
+  "source": "NOAA NBM core AWS 12Z",
+  "generated_utc": "2026-12-24T17:38:48Z",
+  "cycle_utc_iso": "2026-12-24T12:00:00Z",
+  "cycle": "NBM 12Z",
   "valid_period": {
     "hours": 72,
-    "start_utc": "2026-12-24T06:00:00Z",
-    "end_utc": "2026-12-27T06:00:00Z"
+    "start_utc": "2026-12-24T12:00:00Z",
+    "end_utc": "2026-12-27T12:00:00Z"
   },
   "threats": {
     "WIND": {
       "id": "WIND",
       "title": "Wind",
       "name": "Wind",
-      "prob": 13.152173913043486,
-      "probability": 13.152173913043486,
+      "prob": 36.52173913043479,
+      "probability": 36.52173913043479,
       "risk": 3,
       "risk_level": 3,
       "risk_label": "Moderate",
       "level": 3,
-      "impact_level": 5,
-      "metric": "Max gust 40 mph",
+      "impact_level": 4,
+      "metric": "Max gust 49 mph",
       "display_label": "Max gust",
-      "display_value": "40 mph",
+      "display_value": "49 mph",
       "window": "72 hr",
-      "peak_start_fxx": 25,
-      "peak_end_fxx": 48,
-      "source_fxx": 48,
-      "peak_valid_utc": "2026-12-25T06:00:00Z",
+      "peak_start_fxx": 49,
+      "peak_end_fxx": 72,
+      "source_fxx": 72,
+      "peak_valid_utc": "2026-12-27T06:00:00Z",
       "driver": "NBM QMD 24-hour maximum gust probabilities at KRNO",
       "methodology": "Wind summary uses QMD 24-hour maximum gust probability-of-threshold exceedance for the 0-24, 24-48, and 48-72 hour windows mapped through the KRNO likelihood-vs-impact risk matrix.",
       "data_status": "live",
@@ -50,44 +50,44 @@
           "source": "NBM 3-hour wind / QMD 24-hour max gust"
         }
       ],
-      "likelihood_category": "unlikely",
+      "likelihood_category": "about_as_likely_as_not",
       "risk_method": "krno_threshold_probability_matrix_qmd_24hr_max_gust",
       "source": "NOAA NBM QMD AWS 06Z",
-      "source_cycle_utc_iso": "2026-12-24T06:00:00Z",
+      "source_cycle_utc_iso": "2026-12-24T12:00:00Z",
       "daily_values": [
         {
           "fxx": 24,
-          "gust_mph": 9.6,
-          "valid_utc": "2026-12-24T06:00:00Z",
+          "gust_mph": 33.6,
+          "valid_utc": "2026-12-25T06:00:00Z",
           "probabilities": {
-            "prob_gt_30_mph": 0.0,
-            "prob_gt_45_mph": 0.0,
-            "prob_gt_58_mph": 0.0,
-            "prob_gt_65_mph": 0.0
+            "prob_gt_30_mph": 51.3,
+            "prob_gt_45_mph": 34.5,
+            "prob_gt_58_mph": 13.5,
+            "prob_gt_65_mph": 0.9
           },
-          "risk": 1
+          "risk": 3
         },
         {
           "fxx": 48,
-          "gust_mph": 40.0,
-          "valid_utc": "2026-12-25T06:00:00Z",
+          "gust_mph": 36.9,
+          "valid_utc": "2026-12-26T06:00:00Z",
           "probabilities": {
-            "prob_gt_30_mph": 62.5,
-            "prob_gt_45_mph": 44.9,
-            "prob_gt_58_mph": 25.8,
-            "prob_gt_65_mph": 13.2
+            "prob_gt_30_mph": 59.8,
+            "prob_gt_45_mph": 35.1,
+            "prob_gt_58_mph": 15.0,
+            "prob_gt_65_mph": 5.7
           },
           "risk": 3
         },
         {
           "fxx": 72,
-          "gust_mph": 34.9,
-          "valid_utc": "2026-12-26T06:00:00Z",
+          "gust_mph": 49.0,
+          "valid_utc": "2026-12-27T06:00:00Z",
           "probabilities": {
-            "prob_gt_30_mph": 50.2,
-            "prob_gt_45_mph": 29.2,
-            "prob_gt_58_mph": 15.2,
-            "prob_gt_65_mph": 10.4
+            "prob_gt_30_mph": 83.2,
+            "prob_gt_45_mph": 57.8,
+            "prob_gt_58_mph": 36.5,
+            "prob_gt_65_mph": 22.6
           },
           "risk": 3
         }
@@ -97,8 +97,8 @@
       "id": "LIGHTNING",
       "title": "Lightning",
       "name": "Lightning",
-      "prob": 3.0,
-      "probability": 3.0,
+      "prob": 4.0,
+      "probability": 4.0,
       "risk": 1,
       "risk_level": 1,
       "risk_label": "Little to None",
@@ -106,11 +106,11 @@
       "impact_level": 1,
       "metric": "Peak 3-hour thunder probability",
       "display_label": "Peak 3-hour thunder probability",
-      "display_value": "Thunder 3%",
+      "display_value": "Thunder 4%",
       "window": "72 hr",
-      "peak_start_fxx": 61,
-      "peak_end_fxx": 63,
-      "source_fxx": 63,
+      "peak_start_fxx": 55,
+      "peak_end_fxx": 57,
+      "source_fxx": 57,
       "peak_valid_utc": "2026-12-26T21:00:00Z",
       "driver": "NBM core 3-hour thunder probability at KRNO",
       "methodology": "NBM AWS core gridpoint values summarized over the 72-hour DSS window.",
@@ -126,27 +126,27 @@
       ],
       "likelihood_category": "extremely_unlikely",
       "risk_method": "krno_threshold_probability_matrix_core",
-      "source": "NOAA NBM core AWS 06Z"
+      "source": "NOAA NBM core AWS 12Z"
     },
     "SNOW": {
       "id": "SNOW",
       "title": "Snow",
       "name": "Snow",
-      "prob": 0.0,
-      "probability": 0.0,
-      "risk": 2,
-      "risk_level": 2,
-      "risk_label": "Minor",
-      "level": 2,
+      "prob": 21.0,
+      "probability": 21.0,
+      "risk": 3,
+      "risk_level": 3,
+      "risk_label": "Moderate",
+      "level": 3,
       "impact_level": 2,
-      "metric": "72-hr total 0.35 in",
+      "metric": "72-hr total 0.24 in",
       "display_label": "72-hr total",
-      "display_value": "0.35 in",
+      "display_value": "0.24 in",
       "window": "72 hr",
-      "peak_start_fxx": 64,
-      "peak_end_fxx": 66,
-      "source_fxx": 66,
-      "peak_valid_utc": "2026-12-27T00:00:00Z",
+      "peak_start_fxx": 52,
+      "peak_end_fxx": 54,
+      "source_fxx": 54,
+      "peak_valid_utc": "2026-12-26T18:00:00Z",
       "driver": "NBM core snow amount summarized over 72 hours",
       "methodology": "NBM AWS core gridpoint values summarized over the 72-hour DSS window.",
       "data_status": "live",
@@ -165,16 +165,16 @@
           "source": "NBM 6-hour snow amount/probability"
         }
       ],
-      "likelihood_category": "extremely_unlikely",
+      "likelihood_category": "unlikely",
       "risk_method": "krno_threshold_probability_matrix_core",
-      "source": "NOAA NBM core AWS 06Z"
+      "source": "NOAA NBM core AWS 12Z"
     },
     "VISIBILITY": {
       "id": "VISIBILITY",
       "title": "Visibility",
       "name": "Visibility",
-      "prob": 30.0,
-      "probability": 30.0,
+      "prob": 36.0,
+      "probability": 36.0,
       "risk": 3,
       "risk_level": 3,
       "risk_label": "Moderate",
@@ -182,12 +182,12 @@
       "impact_level": 3,
       "metric": "Lowest visibility",
       "display_label": "Lowest visibility",
-      "display_value": "Visibility 2.5 mi",
+      "display_value": "Visibility 1.1 mi",
       "window": "72 hr",
-      "peak_start_fxx": 61,
-      "peak_end_fxx": 63,
-      "source_fxx": 63,
-      "peak_valid_utc": "2026-12-26T21:00:00Z",
+      "peak_start_fxx": 58,
+      "peak_end_fxx": 60,
+      "source_fxx": 60,
+      "peak_valid_utc": "2026-12-27T00:00:00Z",
       "driver": "NBM core visibility at KRNO",
       "methodology": "NBM AWS core gridpoint values summarized over the 72-hour DSS window.",
       "data_status": "live",
@@ -206,9 +206,9 @@
           "source": "NBM 3-hour visibility probabilities"
         }
       ],
-      "likelihood_category": "unlikely",
+      "likelihood_category": "about_as_likely_as_not",
       "risk_method": "krno_threshold_probability_matrix_core",
-      "source": "NOAA NBM core AWS 06Z"
+      "source": "NOAA NBM core AWS 12Z"
     },
     "FZRA": {
       "id": "FZRA",
@@ -225,10 +225,10 @@
       "display_label": "72-hr total",
       "display_value": "Trace",
       "window": "72 hr",
-      "peak_start_fxx": 64,
-      "peak_end_fxx": 66,
-      "source_fxx": 66,
-      "peak_valid_utc": "2026-12-27T00:00:00Z",
+      "peak_start_fxx": 46,
+      "peak_end_fxx": 48,
+      "source_fxx": 48,
+      "peak_valid_utc": "2026-12-26T12:00:00Z",
       "driver": "NBM core fzra amount summarized over 72 hours",
       "methodology": "NBM AWS core gridpoint values summarized over the 72-hour DSS window.",
       "data_status": "live",
@@ -249,26 +249,26 @@
       ],
       "likelihood_category": "extremely_unlikely",
       "risk_method": "krno_threshold_probability_matrix_core",
-      "source": "NOAA NBM core AWS 06Z"
+      "source": "NOAA NBM core AWS 12Z"
     },
     "FLASH_FREEZE": {
       "id": "FLASH_FREEZE",
       "title": "Flash Freeze",
       "name": "Flash Freeze",
-      "prob": 26.8,
-      "probability": 26.8,
-      "risk": 3,
-      "risk_level": 3,
-      "risk_label": "Moderate",
-      "level": 3,
+      "prob": 38.4,
+      "probability": 38.4,
+      "risk": 4,
+      "risk_level": 4,
+      "risk_label": "Major",
+      "level": 4,
       "impact_level": 5,
       "metric": "Wet-surface freeze probability",
       "display_label": "Joint probability",
-      "display_value": "27%",
+      "display_value": "38%",
       "window": "72 hr",
-      "peak_start_fxx": 28,
-      "peak_end_fxx": 30,
-      "source_fxx": 36,
+      "peak_start_fxx": 22,
+      "peak_end_fxx": 24,
+      "source_fxx": 30,
       "peak_valid_utc": "2026-12-25T12:00:00Z",
       "driver": "NBM QMD temperature probability and wet-surface probability at KRNO",
       "methodology": "Flash-freeze summary uses the highest 3-hour joint probability of wet surface and cold temperature threshold.",
@@ -288,16 +288,16 @@
           "source": "NBM 3-hour temperature probabilities + wet-surface proxy"
         }
       ],
-      "likelihood_category": "unlikely",
+      "likelihood_category": "about_as_likely_as_not",
       "risk_method": "krno_joint_probability_qmd_temperature_wet_surface",
-      "source": "NOAA NBM QMD AWS 00Z"
+      "source": "NOAA NBM QMD AWS 06Z"
     },
     "RAIN": {
       "id": "RAIN",
       "title": "Rain",
       "name": "Rain",
-      "prob": 33.0,
-      "probability": 33.0,
+      "prob": 23.1,
+      "probability": 23.1,
       "risk": 2,
       "risk_level": 2,
       "risk_label": "Minor",
@@ -307,9 +307,9 @@
       "display_label": "QMD 72-hr total",
       "display_value": "0.37 in",
       "window": "72 hr",
-      "peak_start_fxx": 67,
-      "peak_end_fxx": 72,
-      "source_fxx": 72,
+      "peak_start_fxx": 61,
+      "peak_end_fxx": 66,
+      "source_fxx": 66,
       "peak_valid_utc": "2026-12-27T00:00:00Z",
       "driver": "NBM QMD 6-hour precipitation probabilities and deterministic precipitation at KRNO",
       "methodology": "Rain summary uses QMD 6-hour precipitation windows mapped to the KRNO rain/flooding impact table and likelihood-vs-impact matrix.",
@@ -329,13 +329,13 @@
           "source": "NBM QMD 6-hour rain probabilities"
         }
       ],
-      "likelihood_category": "about_as_likely_as_not",
+      "likelihood_category": "unlikely",
       "risk_method": "krno_threshold_probability_matrix_qmd_6hr_precip",
-      "source": "NOAA NBM QMD AWS 00Z",
+      "source": "NOAA NBM QMD AWS 06Z",
       "six_hour_values": [
         {
           "fxx": 6,
-          "valid_utc": "2026-12-24T06:00:00Z",
+          "valid_utc": "2026-12-24T12:00:00Z",
           "start_fxx": 1,
           "end_fxx": 6,
           "amount_in": 0.0,
@@ -351,7 +351,7 @@
         },
         {
           "fxx": 12,
-          "valid_utc": "2026-12-24T12:00:00Z",
+          "valid_utc": "2026-12-24T18:00:00Z",
           "start_fxx": 7,
           "end_fxx": 12,
           "amount_in": 0.0,
@@ -367,7 +367,7 @@
         },
         {
           "fxx": 18,
-          "valid_utc": "2026-12-24T18:00:00Z",
+          "valid_utc": "2026-12-25T00:00:00Z",
           "start_fxx": 13,
           "end_fxx": 18,
           "amount_in": 0.0,
@@ -383,7 +383,7 @@
         },
         {
           "fxx": 24,
-          "valid_utc": "2026-12-25T00:00:00Z",
+          "valid_utc": "2026-12-25T06:00:00Z",
           "start_fxx": 19,
           "end_fxx": 24,
           "amount_in": 0.0,
@@ -399,9 +399,41 @@
         },
         {
           "fxx": 30,
-          "valid_utc": "2026-12-25T06:00:00Z",
+          "valid_utc": "2026-12-25T12:00:00Z",
           "start_fxx": 25,
           "end_fxx": 30,
+          "amount_in": 0.0,
+          "rate_in_hr": 0.0,
+          "impact_level": 1,
+          "risk": 1,
+          "probabilities": {
+            "prob_0p5_6hr": 0.1,
+            "prob_1p5_6hr": 0.0,
+            "prob_3p0_6hr": 0.0,
+            "prob_5p0_6hr": 0.0
+          }
+        },
+        {
+          "fxx": 36,
+          "valid_utc": "2026-12-25T18:00:00Z",
+          "start_fxx": 31,
+          "end_fxx": 36,
+          "amount_in": 0.0,
+          "rate_in_hr": 0.0,
+          "impact_level": 1,
+          "risk": 1,
+          "probabilities": {
+            "prob_0p5_6hr": 0.2,
+            "prob_1p5_6hr": 0.0,
+            "prob_3p0_6hr": 0.0,
+            "prob_5p0_6hr": 0.0
+          }
+        },
+        {
+          "fxx": 42,
+          "valid_utc": "2026-12-26T00:00:00Z",
+          "start_fxx": 37,
+          "end_fxx": 42,
           "amount_in": 0.0,
           "rate_in_hr": 0.0,
           "impact_level": 1,
@@ -414,40 +446,8 @@
           }
         },
         {
-          "fxx": 36,
-          "valid_utc": "2026-12-25T12:00:00Z",
-          "start_fxx": 31,
-          "end_fxx": 36,
-          "amount_in": 0.012,
-          "rate_in_hr": 0.002,
-          "impact_level": 1,
-          "risk": 1,
-          "probabilities": {
-            "prob_0p5_6hr": 0.1,
-            "prob_1p5_6hr": 0.0,
-            "prob_3p0_6hr": 0.0,
-            "prob_5p0_6hr": 0.0
-          }
-        },
-        {
-          "fxx": 42,
-          "valid_utc": "2026-12-25T18:00:00Z",
-          "start_fxx": 37,
-          "end_fxx": 42,
-          "amount_in": 0.011,
-          "rate_in_hr": 0.002,
-          "impact_level": 1,
-          "risk": 1,
-          "probabilities": {
-            "prob_0p5_6hr": 0.5,
-            "prob_1p5_6hr": 0.0,
-            "prob_3p0_6hr": 0.0,
-            "prob_5p0_6hr": 0.0
-          }
-        },
-        {
           "fxx": 48,
-          "valid_utc": "2026-12-26T00:00:00Z",
+          "valid_utc": "2026-12-26T06:00:00Z",
           "start_fxx": 43,
           "end_fxx": 48,
           "amount_in": 0.0,
@@ -463,7 +463,7 @@
         },
         {
           "fxx": 54,
-          "valid_utc": "2026-12-26T06:00:00Z",
+          "valid_utc": "2026-12-26T12:00:00Z",
           "start_fxx": 49,
           "end_fxx": 54,
           "amount_in": 0.0,
@@ -479,15 +479,15 @@
         },
         {
           "fxx": 60,
-          "valid_utc": "2026-12-26T12:00:00Z",
+          "valid_utc": "2026-12-26T18:00:00Z",
           "start_fxx": 55,
           "end_fxx": 60,
-          "amount_in": 0.0,
-          "rate_in_hr": 0.0,
+          "amount_in": 0.102,
+          "rate_in_hr": 0.017,
           "impact_level": 1,
-          "risk": 1,
+          "risk": 2,
           "probabilities": {
-            "prob_0p5_6hr": 0.0,
+            "prob_0p5_6hr": 10.0,
             "prob_1p5_6hr": 0.0,
             "prob_3p0_6hr": 0.0,
             "prob_5p0_6hr": 0.0
@@ -495,15 +495,15 @@
         },
         {
           "fxx": 66,
-          "valid_utc": "2026-12-26T18:00:00Z",
+          "valid_utc": "2026-12-27T00:00:00Z",
           "start_fxx": 61,
           "end_fxx": 66,
-          "amount_in": 0.071,
-          "rate_in_hr": 0.012,
+          "amount_in": 0.253,
+          "rate_in_hr": 0.042,
           "impact_level": 1,
-          "risk": 1,
+          "risk": 2,
           "probabilities": {
-            "prob_0p5_6hr": 3.1,
+            "prob_0p5_6hr": 23.1,
             "prob_1p5_6hr": 0.0,
             "prob_3p0_6hr": 0.0,
             "prob_5p0_6hr": 0.0
@@ -511,16 +511,16 @@
         },
         {
           "fxx": 72,
-          "valid_utc": "2026-12-27T00:00:00Z",
+          "valid_utc": "2026-12-27T06:00:00Z",
           "start_fxx": 67,
           "end_fxx": 72,
-          "amount_in": 0.276,
-          "rate_in_hr": 0.046,
+          "amount_in": 0.018,
+          "rate_in_hr": 0.003,
           "impact_level": 1,
-          "risk": 2,
+          "risk": 1,
           "probabilities": {
-            "prob_0p5_6hr": 33.0,
-            "prob_1p5_6hr": 0.1,
+            "prob_0p5_6hr": 0.2,
+            "prob_1p5_6hr": 0.0,
             "prob_3p0_6hr": 0.0,
             "prob_5p0_6hr": 0.0
           }
@@ -531,21 +531,21 @@
       "id": "TEMPERATURE",
       "title": "TEMPERATURE",
       "name": "TEMPERATURE",
-      "prob": 89.0,
-      "probability": 89.0,
+      "prob": 98.0,
+      "probability": 98.0,
       "risk": 3,
       "risk_level": 3,
       "risk_label": "Moderate",
       "level": 3,
       "impact_level": 3,
-      "metric": "Max 47\u00b0F / Min 30\u00b0F",
+      "metric": "Max 45\u00b0F / Min 28\u00b0F",
       "display_label": "Max / Min",
-      "display_value": "47\u00b0F / 30\u00b0F",
+      "display_value": "45\u00b0F / 28\u00b0F",
       "window": "72 hr",
-      "peak_start_fxx": 4,
-      "peak_end_fxx": 6,
-      "source_fxx": 12,
-      "peak_valid_utc": "2026-12-24T12:00:00Z",
+      "peak_start_fxx": 1,
+      "peak_end_fxx": 3,
+      "source_fxx": 9,
+      "peak_valid_utc": "2026-12-24T15:00:00Z",
       "driver": "NBM QMD 24-hour max/min temperature probabilities at KRNO",
       "methodology": "Temperature summary uses QMD 24-hour max-temperature and min-temperature probability-of-threshold exceedance for cold and date-specific KRNO heat thresholds, mapped through the KRNO likelihood-vs-impact risk matrix.",
       "data_status": "live",
@@ -564,15 +564,15 @@
           "source": "NBM/QMD 3-hour temperature probabilities with KRNO heat thresholds"
         }
       ],
-      "likelihood_category": "likely",
+      "likelihood_category": "very_likely",
       "risk_method": "krno_threshold_probability_matrix_qmd_temperature",
-      "source": "NOAA NBM QMD AWS 00Z",
+      "source": "NOAA NBM QMD AWS 06Z",
       "daily_values": [
         {
           "fxx": 24,
-          "valid_utc": "2026-12-25T00:00:00Z",
+          "valid_utc": "2026-12-25T06:00:00Z",
           "window_kind": "max",
-          "temp_f": 47.0,
+          "temp_f": 45.4,
           "heat_thresholds": {
             "2": 71.0,
             "3": 90.0,
@@ -635,9 +635,9 @@
         },
         {
           "fxx": 48,
-          "valid_utc": "2026-12-26T00:00:00Z",
+          "valid_utc": "2026-12-26T06:00:00Z",
           "window_kind": "max",
-          "temp_f": 43.6,
+          "temp_f": 44.0,
           "heat_thresholds": {
             "2": 71.0,
             "3": 90.0,
@@ -700,9 +700,9 @@
         },
         {
           "fxx": 72,
-          "valid_utc": "2026-12-27T00:00:00Z",
+          "valid_utc": "2026-12-27T06:00:00Z",
           "window_kind": "max",
-          "temp_f": 45.8,
+          "temp_f": 45.6,
           "heat_thresholds": {
             "2": 71.0,
             "3": 90.0,
@@ -765,9 +765,9 @@
         },
         {
           "fxx": 36,
-          "valid_utc": "2026-12-25T12:00:00Z",
+          "valid_utc": "2026-12-25T18:00:00Z",
           "window_kind": "min",
-          "temp_f": 30.4,
+          "temp_f": 27.8,
           "heat_thresholds": {
             "2": 71.0,
             "3": 90.0,
@@ -777,26 +777,51 @@
           "impact_level": 3,
           "risk": 3,
           "probabilities": {
-            "prob_lt_10_f": 10.7,
-            "prob_lt_20_f": 21.4,
-            "prob_lt_32_f": 67.0,
+            "prob_lt_10_f": 0.0,
+            "prob_lt_20_f": 29.4,
+            "prob_lt_32_f": 80.0,
             "prob_lt_40_f": 100.0
           },
           "native_cold_probability_thresholds": [
+            {
+              "threshold_k": 233.15,
+              "threshold_f": -40.0,
+              "probability": 0.0
+            },
+            {
+              "threshold_k": 244.261,
+              "threshold_f": -20.0,
+              "probability": 0.0
+            },
+            {
+              "threshold_k": 249.817,
+              "threshold_f": -10.0,
+              "probability": 0.0
+            },
             {
               "threshold_k": 255.372,
               "threshold_f": -0.0,
               "probability": 0.0
             },
             {
+              "threshold_k": 260.928,
+              "threshold_f": 10.0,
+              "probability": 0.0
+            },
+            {
               "threshold_k": 270.928,
               "threshold_f": 28.0,
-              "probability": 30.0
+              "probability": 53.0
             },
             {
               "threshold_k": 273.15,
               "threshold_f": 32.0,
-              "probability": 67.0
+              "probability": 80.0
+            },
+            {
+              "threshold_k": 275.372,
+              "threshold_f": 36.0,
+              "probability": 90.0
             }
           ],
           "native_heat_probability_thresholds": [
@@ -804,36 +829,16 @@
               "threshold_k": 299.817,
               "threshold_f": 80.0,
               "probability": 0.0
-            },
-            {
-              "threshold_k": 305.372,
-              "threshold_f": 90.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 310.928,
-              "threshold_f": 100.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 316.483,
-              "threshold_f": 110.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 322.039,
-              "threshold_f": 120.0,
-              "probability": 0.0
             }
           ],
-          "selected_probability": 67.0,
+          "selected_probability": 80.0,
           "selected_probability_key": "prob_lt_32_f"
         },
         {
           "fxx": 60,
-          "valid_utc": "2026-12-26T12:00:00Z",
+          "valid_utc": "2026-12-26T18:00:00Z",
           "window_kind": "min",
-          "temp_f": 26.7,
+          "temp_f": 25.6,
           "heat_thresholds": {
             "2": 71.0,
             "3": 90.0,
@@ -843,26 +848,51 @@
           "impact_level": 3,
           "risk": 3,
           "probabilities": {
-            "prob_lt_10_f": 23.9,
-            "prob_lt_20_f": 47.9,
-            "prob_lt_32_f": 89.0,
+            "prob_lt_10_f": 0.0,
+            "prob_lt_20_f": 45.6,
+            "prob_lt_32_f": 98.0,
             "prob_lt_40_f": 100.0
           },
           "native_cold_probability_thresholds": [
+            {
+              "threshold_k": 233.15,
+              "threshold_f": -40.0,
+              "probability": 0.0
+            },
+            {
+              "threshold_k": 244.261,
+              "threshold_f": -20.0,
+              "probability": 0.0
+            },
+            {
+              "threshold_k": 249.817,
+              "threshold_f": -10.0,
+              "probability": 0.0
+            },
             {
               "threshold_k": 255.372,
               "threshold_f": -0.0,
               "probability": 0.0
             },
             {
+              "threshold_k": 260.928,
+              "threshold_f": 10.0,
+              "probability": 0.0
+            },
+            {
               "threshold_k": 270.928,
               "threshold_f": 28.0,
-              "probability": 67.0
+              "probability": 82.0
             },
             {
               "threshold_k": 273.15,
               "threshold_f": 32.0,
-              "probability": 89.0
+              "probability": 98.0
+            },
+            {
+              "threshold_k": 275.372,
+              "threshold_f": 36.0,
+              "probability": 99.0
             }
           ],
           "native_heat_probability_thresholds": [
@@ -870,29 +900,9 @@
               "threshold_k": 299.817,
               "threshold_f": 80.0,
               "probability": 0.0
-            },
-            {
-              "threshold_k": 305.372,
-              "threshold_f": 90.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 310.928,
-              "threshold_f": 100.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 316.483,
-              "threshold_f": 110.0,
-              "probability": 0.0
-            },
-            {
-              "threshold_k": 322.039,
-              "threshold_f": 120.0,
-              "probability": 0.0
             }
           ],
-          "selected_probability": 89.0,
+          "selected_probability": 98.0,
           "selected_probability_key": "prob_lt_32_f"
         }
       ],
@@ -907,8 +917,8 @@
           60
         ]
       },
-      "peak_valid_start_utc": "2026-12-24T09:00:00Z",
-      "peak_valid_end_utc": "2026-12-24T12:00:00Z",
+      "peak_valid_start_utc": "2026-12-24T12:00:00Z",
+      "peak_valid_end_utc": "2026-12-24T15:00:00Z",
       "peak_timing_source": "3-hour temperature timeline block",
       "selected_probability_key": "prob_lt_32_f",
       "timing_kind": "min"
@@ -918,25 +928,25 @@
     {
       "id": "WIND",
       "risk": 3,
-      "probability": 13.152173913043486,
+      "probability": 36.52173913043479,
       "level": 3
     },
     {
       "id": "LIGHTNING",
       "risk": 1,
-      "probability": 3.0,
+      "probability": 4.0,
       "level": 1
     },
     {
       "id": "SNOW",
-      "risk": 2,
-      "probability": 0.0,
-      "level": 2
+      "risk": 3,
+      "probability": 21.0,
+      "level": 3
     },
     {
       "id": "VISIBILITY",
       "risk": 3,
-      "probability": 30.0,
+      "probability": 36.0,
       "level": 3
     },
     {
@@ -947,20 +957,20 @@
     },
     {
       "id": "FLASH_FREEZE",
-      "risk": 3,
-      "probability": 26.8,
-      "level": 3
+      "risk": 4,
+      "probability": 38.4,
+      "level": 4
     },
     {
       "id": "RAIN",
       "risk": 2,
-      "probability": 33.0,
+      "probability": 23.1,
       "level": 2
     },
     {
       "id": "TEMPERATURE",
       "risk": 3,
-      "probability": 89.0,
+      "probability": 98.0,
       "level": 3
     }
   ],
